@@ -19,10 +19,7 @@ Whether you're preparing for coding interviews, strengthening your problem-solvi
 
 ```text
 ├── [Language]/               # e.g., Java, Python, CPP
-│   ├── [DSA_Topic]/          # e.g., Arrays, Strings, Two_Pointers, Graphs
-│   │   ├── Easy/
-│   │   ├── Medium/
-│   │   └── Hard/
+│   ├── [DSA_Topic]/          # e.g., Arrays, Strings, Two Pointers, Graphs
 ├── CONTRIBUTING.md
 └── README.md
 ```
@@ -32,12 +29,10 @@ Whether you're preparing for coding interviews, strengthening your problem-solvi
 ```text
 Java/
 └── Arrays/
-    ├── Easy/
-    │   ├── Largest Element in Array.java
-    │   ├── Second Largest Element.java
-    │   └── Check if Array is Sorted.java
-    ├── Medium/
-    └── Hard/
+    ├── Largest Element in Array.java
+    ├── Second Largest Element.java
+    └── Check if Array is Sorted.java
+
 ```
 
 ---
