@@ -8,19 +8,19 @@ By sharing your solutions, you're helping build a well-organized, community-driv
 
 # 1. Directory Structure & File Naming
 
-Please place your solution in the correct directory based on the programming language, DSA topic, and difficulty level.
+Please place your solution in the correct directory based on the programming language, DSA topic.
 
 ## Directory Structure
 
 ```text
-/[Language]/[DSA_Topic]/[Difficulty]/[ProblemName].[extension]
+/[Language]/[DSA_Topic]/[ProblemName].[extension]
 ```
 
 ### Example
 
 ```text
-Java/Arrays/Easy/TwoSum.java
-Python/LinkedList/Medium/reverse_linked_list.py
+Java/Arrays/TwoSum.java
+Python/LinkedList/reverse_linked_list.py
 ```
 
 ---
@@ -60,9 +60,8 @@ In such cases, you may use the following structure:
 ```text
 Java/
 └── Arrays/
-    └── Easy/
-        └── Problem_123A/
-            └── Main.java
+    └── Problem_123A/
+        └── Main.java
 ```
 
 This keeps the repository organized while satisfying platform requirements.
