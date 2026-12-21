@@ -7,7 +7,7 @@
 # Approach:
 # Traverse both binary strings from right to left and add corresponding bits.
 # Calculate the resulting digit and carry, then reverse the result to obtain
-# the final binary sum.
+# the final binary sum
 
 class Solution:
     def addBinary(self, a: str, b: str) -> str:

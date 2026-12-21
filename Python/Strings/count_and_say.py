@@ -7,7 +7,7 @@
 # Approach:
 # Start with the string "1" and generate the next sequence iteratively.
 # Count consecutive identical characters and append their count followed
-# by the character to construct the next sequence.
+# by the character to construct the next sequence
 
 class Solution:
     def countAndSay(self, n: int) -> str:
